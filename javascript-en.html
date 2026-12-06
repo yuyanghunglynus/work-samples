@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Father of JavaScript Reveals the Inside Story of Its Creation — Yu Yang Hung</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+  :root { --paper: #faf7f1; --ink: #1c1a17; --muted: #6f6a63; --accent: #9c2b1f; --line: #ddd5c8; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: 'Inter', -apple-system, sans-serif; line-height: 1.6; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 40px 22px 64px; }
+  .back { font-size: 13.5px; font-weight: 600; color: var(--accent); text-decoration: none; }
+  .back:hover { text-decoration: underline; }
+  h1 { font-family: 'Fraunces', Georgia, serif; font-size: 34px; line-height: 1.2; margin: 22px 0 6px; font-weight: 700; }
+  .zh { font-family: 'Newsreader', Georgia, serif; font-size: 16px; color: var(--muted); margin: 0 0 6px; }
+  .meta { font-size: 13.5px; color: var(--muted); margin: 0 0 26px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+  .meta a { color: var(--muted); }
+  article p { font-family: 'Newsreader', Georgia, serif; font-size: 18px; line-height: 1.75; margin: 0 0 18px; }
+  article h3 { font-family: 'Fraunces', Georgia, serif; font-size: 21px; margin: 30px 0 10px; }
+  .byline { font-family: 'Inter', sans-serif; font-size: 13.5px; color: var(--muted); margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--line); }
+  footer { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+  footer a { color: var(--muted); }
+  @media (max-width: 600px) { h1 { font-size: 27px; } article p { font-size: 17px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">&larr; Back to work samples</a>
+  <h1>The Father of JavaScript Reveals the Inside Story of Its Creation</h1>
+  <p class="zh">（直擊 Modern Web 2015：JavaScript 之父揭露 JavaScript 幕後開發秘辛）</p>
+  <p class="meta">English translation of a story originally published in Chinese at iThome, Taipei, 2015 &middot; <a href="https://www.ithome.com.tw/news/96104">Read the original (Chinese)</a></p>
+  <article>
+  <p>On the first day of the Modern Web conference, Brendan Eich — the father of JavaScript and a co-founder of the Mozilla Foundation — opened the event with a talk looking back on twenty years of JavaScript.</p>
+  <p>Eich built JavaScript in just 10 days in 1995. He revealed that the decision to use the four letters &quot;Java&quot; in the name was purely a marketing consideration: he wanted to borrow Java&#x27;s fame so that more people would notice JavaScript. Eich wanted JavaScript to look at first glance like Java, although the two are in fact very different.</p>
+  <p>Java was released by Sun, which was later acquired by Oracle, while JavaScript was released by Netscape and was originally named LiveScript. Because Netscape&#x27;s browser supported Java applets, and Java had become hugely popular, LiveScript was renamed JavaScript to share in the spotlight. Netscape later submitted JavaScript to ECMA, which standardized it as ECMAScript. JavaScript&#x27;s true siblings are Adobe Flash&#x27;s ActionScript and Microsoft&#x27;s JScript, both built on the ECMAScript standard. Eich joked, &quot;The C language is like the great-grandfather, C++ the grandfather, Java the father, and then comes JavaScript&#x27;s generation.&quot;</p>
+  <h3>JavaScript supports multiple programming styles at once</h3>
+  <p>Yet Eich, JavaScript&#x27;s father, never expected — and does not believe — that JavaScript would become as popular as it is today. He even said, &quot;Many times I thought &#x27;it&#x27; would die.&quot; There were reasons for thinking so.</p>
+  <p>The story goes back more than a decade to the Microsoft antitrust case, when the U.S. federal government, believing Microsoft was attempting to monopolize the market and engage in bundled selling, joined 19 states and the District of Columbia in suing the company. Microsoft squeezed out non-Microsoft products such as Java and Flash, and usage of Netscape&#x27;s Navigator browser — JavaScript&#x27;s home — kept declining, sharply reducing the company&#x27;s revenue from advertising and product sales, and JavaScript suffered along with it. In the end, Microsoft conceded and reached a settlement with the Department of Justice.</p>
+  <p>Eich has since changed his mind. He praised his &quot;child&quot; JavaScript with two characteristics: it is highly &quot;dynamic&quot; and &quot;multi-paradigm&quot; — it can be written in multiple programming styles at once. He also said that a programming language never develops exactly as first imagined, &quot;because programs grow up, just like the languages we speak, such as English or Chinese. What never changes is that they will keep becoming better suited to human beings. Nothing is perfect at the beginning; only through constant change and correction do we keep the best and discard the rest.&quot;</p>
+  <h3>JavaScript now executes as efficiently as bytecode programs</h3>
+  <p>Eich created JavaScript in only 10 days, and explained that his inspiration came from the Self language. Self was designed around simplicity: it has no concept of classes, only the concept of objects, and treats messages as the most basic operation. Precisely because of this, JavaScript became a prototype-based language.</p>
+  <p>Although Java and JavaScript are both object-oriented languages, their syntax and object inheritance mechanisms are different. Eich emphasized that one of the biggest differences is typing: Java is statically typed, meaning developers must define the type of a variable when writing Java code, while JavaScript does not require this, which makes JavaScript programs more flexible and easier to develop. But this is also JavaScript&#x27;s fatal weakness — dynamic typing affected its execution performance.</p>
+  <p>Now, however, Mozilla&#x27;s Asm.js is a compiled subset of JavaScript whose architecture restricts the syntax that originally dragged down JavaScript&#x27;s performance. Eich explained that Asm.js was created precisely to solve this problem, allowing JavaScript to execute as efficiently as bytecode programs.</p>
+  <p>In his talk, Eich demonstrated two 3D games built with the Unity and Unreal game engines, which support Asm.js. JavaScript&#x27;s execution performance once limited its applications on the web, but because of Asm.js, even compute-intensive, performance-critical applications such as games can now run on web platforms. Eich mentioned that he designed JavaScript not only to give non-heavy-duty developers a language they could use, but also to give developers an option for moving from statically typed languages like Java to a dynamically typed one — yet Asm.js has now brought JavaScript back toward static typing.</p>
+  <h3>The ES3 standard defined JavaScript&#x27;s core features</h3>
+  <p>Eich used the structure of the solar system to describe JavaScript: at the core is the ES3 standard (ECMAScript 3), which defined some of JavaScript&#x27;s core features and can still support older browsers. He also specially demonstrated JavaScript web pages from many years ago still running in the latest Firefox browser, and proudly stated that this proves JavaScript&#x27;s compatibility is remarkably good. ES6 is JavaScript&#x27;s current standard in 2015, with considerable changes in syntax and concepts from previous versions. He also mentioned that the ES7 standard would be adopted within a year, and that progress to the ES8 standard was expected in 2017.</p>
+  <h3>Affirming Microsoft&#x27;s open source push: open source has become a culture</h3>
+  <p>Some online commentary holds that Microsoft&#x27;s recent active promotion of TypeScript, an open-source programming language compatible with JavaScript, is motivated by a desire to strongly influence the setting of the ES7 standard. Eich does not see it that way. He said the ES standard cannot be manipulated by a single organization, and that Microsoft brought in the father of C# to lead TypeScript; Microsoft&#x27;s frequent open-source moves recently show that it is serious about participating. &quot;The more people contribute their efforts, the better it is for the development of the whole ecosystem — open source has plainly become a culture.&quot;</p>
+  <p>JavaScript appeared in 1995; by 1997, people had begun discussing open-source operating systems such as Linux, and Eich believed from that time that open source was the trend of the future.</p>
+  <p>He therefore decided to found the Mozilla Foundation in 2003, and then the Mozilla Corporation in 2005; both are responsible for the development, testing, distribution, and commercial activities of open-source products, with the Foundation later focusing on overseeing and managing projects that have not been productized.</p>
+  <p>Eich emphasized that open-source thinking is no longer merely about business opportunities or personal hobbies. &quot;It is not only a trend — it will also change the technology ecosystem. The more you contribute, the more opportunities you get.&quot; (By Yu-Yang Hong and Chien-Hsing Li)</p>
+  </article>
+  <p class="byline">By Yu-Yang Hong and Chien-Hsing Li &middot; iThome, 2015 &middot; Translated from the original Chinese text.</p>
+  <footer>Yu Yang Hung (Lynus Hung) &middot; <a href="mailto:YuyangHungLynus@gmail.com">YuyangHungLynus@gmail.com</a> &middot; <a href="index.html">Work samples</a></footer>
+</div>
+</body>
+</html>
